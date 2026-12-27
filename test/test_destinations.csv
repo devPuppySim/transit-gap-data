@@ -1,0 +1,5 @@
+dest_id,dest_name,category,municipality,access_class,nearest_stop_m,nearest_accessible_m,nearest_accessible_code,accessible_within_800m,latitude,longitude
+D001,Test Hospital,Hospital,Test Municipality A,A,213,213,T9001,Yes,49.0868,-123.059
+D002,Test Clinic,Clinic,Test Municipality A,B,111,658,T9005,Yes,49.0948,-123.0385
+D003,Test Seniors Residence,Seniors housing,Test Municipality B,C,495,495,T9006,Yes,49.115,-123.0168
+D004,Test School,School,Test Municipality B,C,3355,3355,T9006,No,49.13,-123.05

@@ -1,4 +1,4 @@
-# transit-gap-data# transit-gap-data
+# transit-gap-data#
 
 Data files for a portfolio map of transit stop accessibility near key destinations in Metro Vancouver.
 

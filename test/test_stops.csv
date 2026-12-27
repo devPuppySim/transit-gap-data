@@ -1,0 +1,7 @@
+stop_code,stop_name,accessible,latitude,longitude
+T9001,Test Stop 1,Yes,49.085000,-123.060000
+T9002,Test Stop 2,No,49.086200,-123.055500
+T9003,Test Stop 3,No,49.095000,-123.040000
+T9004,Test Stop 4,No,49.095800,-123.036800
+T9005,Test Stop 5,Yes,49.099500,-123.044000
+T9006,Test Stop 6,Yes,49.115000,-123.010000

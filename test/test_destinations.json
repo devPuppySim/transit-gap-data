@@ -1,0 +1,54 @@
+[
+ {
+  "dest_id": "D001",
+  "dest_name": "Test Hospital",
+  "category": "Hospital",
+  "municipality": "Test Municipality A",
+  "access_class": "A",
+  "nearest_stop_m": 213,
+  "nearest_accessible_m": 213,
+  "nearest_accessible_code": "T9001",
+  "accessible_within_800m": "Yes",
+  "latitude": 49.0868,
+  "longitude": -123.059
+ },
+ {
+  "dest_id": "D002",
+  "dest_name": "Test Clinic",
+  "category": "Clinic",
+  "municipality": "Test Municipality A",
+  "access_class": "B",
+  "nearest_stop_m": 111,
+  "nearest_accessible_m": 658,
+  "nearest_accessible_code": "T9005",
+  "accessible_within_800m": "Yes",
+  "latitude": 49.0948,
+  "longitude": -123.0385
+ },
+ {
+  "dest_id": "D003",
+  "dest_name": "Test Seniors Residence",
+  "category": "Seniors housing",
+  "municipality": "Test Municipality B",
+  "access_class": "C",
+  "nearest_stop_m": 495,
+  "nearest_accessible_m": 495,
+  "nearest_accessible_code": "T9006",
+  "accessible_within_800m": "Yes",
+  "latitude": 49.115,
+  "longitude": -123.0168
+ },
+ {
+  "dest_id": "D004",
+  "dest_name": "Test School",
+  "category": "School",
+  "municipality": "Test Municipality B",
+  "access_class": "C",
+  "nearest_stop_m": 3355,
+  "nearest_accessible_m": 3355,
+  "nearest_accessible_code": "T9006",
+  "accessible_within_800m": "No",
+  "latitude": 49.13,
+  "longitude": -123.05
+ }
+]
